@@ -1,0 +1,26 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+{% assign p = site.data.profile %}
+  <!-- ========== PUBLICATIONS ========== -->
+  <section class="wrap section first" id="publications">
+    <h1 class="page-title">Publications</h1>
+    <p class="section-lede">Full and up-to-date list on <a href="{{ p.scholar }}" target="_blank" rel="noopener">Google Scholar</a>.</p>
+    {% for group in site.data.publications %}
+    <div class="pub-year">
+      <h3 class="year">{{ group.year }}</h3>
+      <ul class="pubs">
+        {% for paper in group.papers %}
+        <li class="pub">
+          <a class="pub-title" href="{{ paper.link }}" target="_blank" rel="noopener">{{ paper.title }}</a>
+          <p class="pub-authors">{{ paper.authors }}</p>
+          <p class="pub-venue">{{ paper.venue }}</p>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+

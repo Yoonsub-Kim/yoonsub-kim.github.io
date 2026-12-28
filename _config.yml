@@ -1,10 +1,6 @@
-source:      .
-destination: ./_site
-includes:    ./_includes
-
-collections:
-  projects:
-    output: true
-
-plugins:
-  - jekyll-livereload
+title: Yoonsub Kim
+description: PFAS in air — Ph.D. student at UNC-Chapel Hill
+url: "https://yoonsub-kim.github.io"
+baseurl: ""
+exclude:
+  - README.md

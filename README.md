@@ -1,36 +1,19 @@
-# Yoonsub Kim's Website (based on Martin Saveski's template)
+# yoonsub-kim.github.io
 
-## Updates guide
-Change one of the files in `_data`, unless you are changing the look of the website.
+Personal research website, built automatically by GitHub Pages (Jekyll).
 
-Test changes with:
-```
-jekyll serve
-```
+## How to update
 
-Push to the ML web directory:
-```
-rm -rf public_html
-mkdir public_html
-```
-```
-./__deploy.sh
-```
+| To change | Edit this file |
+|---|---|
+| Name, email, links, education, experience, "last updated" | `_data/profile.yml` |
+| Publications | `_data/publications.yml` |
+| Home (intro, About) | `index.html` |
+| Research page | `research.html` |
+| Publications / CV page layout | `publications.html`, `cv.html` |
+| Top menu, footer | `_layouts/default.html` |
+| Colors and layout | `assets/css/style.css` |
+| CV | replace the PDF in `assets/cv/` and update `cv:` in `_data/profile.yml` |
 
-More info on the [Media Lab wiki](http://wiki.media.mit.edu/view/Necsys/WebPagePersonal).
-
-**Stanford links**
-- Use fetch!
-- [Basic WWW for Individual Users](https://uit.stanford.edu/service/web/centralhosting/howto_user)
-- [AFS File Transfer](https://uit.stanford.edu/service/afs/file-transfer/macintosh)
-
-
-## External Libraries
-- Framework: [Jekyll](http://jekyllrb.com/)
-- CSS
-  - [Skeleton](getskeleton.com)
-  - Tabs: [Skeleton Tabs](https://github.com/nathancahill/skeleton-tabs)
-  - Experience: [Timeline](https://codepen.io/NilsWe/pen/FemfK)
-  - Icons: [Font Awesome](http://fontawesome.io/)
-- JS
-  - [Jquery (3.1.1)](https://jquery.com/)
+You can edit any of these directly on github.com (open the file → pencil icon → Commit).
+The site updates about a minute after each commit.

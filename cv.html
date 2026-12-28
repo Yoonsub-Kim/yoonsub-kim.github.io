@@ -1,0 +1,43 @@
+---
+layout: default
+title: CV
+permalink: /cv/
+---
+{% assign p = site.data.profile %}
+  <!-- ========== CV ========== -->
+  <section class="wrap section first" id="cv">
+    <h1 class="page-title">CV</h1>
+    <div class="cv-grid">
+      <div>
+        <h3 class="cv-head">Education</h3>
+        <ul class="cv-list">
+          {% for e in p.education %}
+          <li>
+            <span class="when">{{ e.when }}</span>
+            <div>
+              <p class="what">{{ e.what }}</p>
+              <p class="where">{{ e.where }}</p>
+              {% if e.note %}<p class="note">{% if e.note_link %}<a href="{{ e.note_link }}" target="_blank" rel="noopener">{{ e.note }}</a>{% else %}{{ e.note }}{% endif %}</p>{% endif %}
+            </div>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h3 class="cv-head">Experience</h3>
+        <ul class="cv-list">
+          {% for e in p.experience %}
+          <li>
+            <span class="when">{{ e.when }}</span>
+            <div>
+              <p class="what">{{ e.what }}</p>
+              <p class="where">{{ e.where }}</p>
+            </div>
+          </li>
+          {% endfor %}
+        </ul>
+        <a class="button" href="{{ p.cv }}" target="_blank" rel="noopener">Download full CV</a>
+      </div>
+    </div>
+  </section>
+
