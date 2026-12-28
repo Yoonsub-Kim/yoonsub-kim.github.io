@@ -1,6 +1,8 @@
-title: Yoonsub Kim
-description: PFAS in air — Ph.D. student at UNC-Chapel Hill
-url: "https://yoonsub-kim.github.io"
-baseurl: ""
+source:      .
+destination: ./_site
+includes:    ./_includes
+
 exclude:
   - README.md
+  - Gemfile
+  - Gemfile.lock

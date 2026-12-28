@@ -1,19 +1,19 @@
 # yoonsub-kim.github.io
 
-Personal research website, built automatically by GitHub Pages (Jekyll).
+Personal website, built by GitHub Pages (Jekyll).
+Layout based on Martin Saveski's academic template.
 
 ## How to update
 
-| To change | Edit this file |
+| To change | Edit |
 |---|---|
-| Name, email, links, education, experience, "last updated" | `_data/profile.yml` |
-| Publications | `_data/publications.yml` |
-| Home (intro, About) | `index.html` |
-| Research page | `research.html` |
-| Publications / CV page layout | `publications.html`, `cv.html` |
-| Top menu, footer | `_layouts/default.html` |
-| Colors and layout | `assets/css/style.css` |
-| CV | replace the PDF in `assets/cv/` and update `cv:` in `_data/profile.yml` |
+| Name, title, email, photo, links, CV file | `_data/main_info.yaml` |
+| Publications (newest first) | `_data/publications.yaml` |
+| Education / work timeline | `_data/experience.yaml` |
+| Bio text | `index.html` |
+| Styles | `libs/custom/my_css.css` |
 
-You can edit any of these directly on github.com (open the file → pencil icon → Commit).
-The site updates about a minute after each commit.
+**New CV:** upload the PDF to `assets/cv/`, then change `cv:` in `_data/main_info.yaml`.
+
+You can edit on github.com (pencil icon, then Commit) or in VS Code (Pull, edit, Commit, Sync).
+The site updates a minute or two after each commit.

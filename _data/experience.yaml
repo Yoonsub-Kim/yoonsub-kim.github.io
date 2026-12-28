@@ -1,0 +1,28 @@
+experiences:  
+- place: "UNC Chapel Hill"
+  time: "Aug. 2024 - "
+  title: "Ph.D. Student in Environmental Sciences and Engineering"
+  subtitle: "Advisor: <a href='https://scholar.google.com/citations?user=XCUo8NsAAAAJ&hl=en'  style='text-decoration: none;'>Prof. Barbara Turpin</a>"
+  category: "school"
+
+- place: "Samsung Electronics"
+  time: "Jan. 2021 - Jul. 2024"
+  title: "Engineer in the EHS/Infra Technology Research Center"
+  category: "work"
+
+- place: "Korea University"
+  time: "Mar. 2019 - Feb. 2021"
+  title: "M.S. in Environmental Science and Ecological Engineering"
+  subtitle: "Advisor: <a href='https://eco.korea.ac.kr/professor-main-menu/professor-detail?id=53'  style='text-decoration: none;'>Prof. Jung-Hwan Kwon</a>"
+  category: "school"
+
+- place: "Korea Testing Laboratory"
+  time: "Oct. 2020 - Dec. 2020"
+  title: "Internship in the Environment Assessment Center"
+  category: "work"
+
+- place: "Korea University"
+  time: "Mar. 2012 - Feb. 2019"
+  title: "B.S. in Health and Environmental Science <br> B.S. in Environmental Science and Ecological Engineering"
+  category: "school"
+    
