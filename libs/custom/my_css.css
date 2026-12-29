@@ -213,3 +213,12 @@ h4 {
     letter-spacing: .15rem; text-decoration: none; line-height: 4.5rem; color: #222; }
   .navbar-spacer { display: none; }
 }
+
+/*  ================ Recent news on the home page  ================ */
+.news-short { list-style: none; margin-bottom: 10px; }
+.news-short li { display: flex; margin-bottom: 6px; }
+.news-short-date { flex: 0 0 140px; font-weight: 600; color: rgba(0, 0, 0, 0.55); }
+@media (max-width: 549px) {
+  .news-short li { display: block; margin-bottom: 12px; }
+  .news-short-date { display: block; }
+}

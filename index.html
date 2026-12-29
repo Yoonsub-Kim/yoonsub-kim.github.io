@@ -26,6 +26,16 @@ title: Home
 
 
 
+<div class="docs-section" id="recent-news">
+  <h4>Recent News</h4>
+  <ul class="news-short">
+    {% for item in site.data.news.items limit:3 %}
+    <li><span class="news-short-date">{{ item.date }}</span><span>{{ item.short | default: item.text }}</span></li>
+    {% endfor %}
+  </ul>
+  <a href="{{ "/news/" | prepend: site.baseurl }}">More news →</a>
+</div>
+
 <div class="docs-section" id="publications">
   <h4>Publications</h4>
 

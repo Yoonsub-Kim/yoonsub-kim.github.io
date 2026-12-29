@@ -1,18 +1,23 @@
 # News items, newest first. To add one, copy a block to the top.
+# "short" is the one-line version on the home page (newest 3 are shown).
 # "image" and "alt" are optional.
 items:
   - date: "May 2026"
     text: "Our paper on superoxide chemical ionization mass spectrometry (O<sub>2</sub><sup>−</sup> CIMS) for real-time PFAS measurements was published in <i>Analyst</i>."
+    short: "New paper on O<sub>2</sub><sup>−</sup> CIMS for PFAS published in <i>Analyst</i>."
 
   - date: "May 2026"
     text: "Received an NC OSHERC Pilot Project Award."
+    short: "Received an NC OSHERC Pilot Project Award."
 
   - date: "October 2025"
     text: "Presented a poster at the American Association for Aerosol Research (AAAR) 43rd Annual Conference in Buffalo, NY."
+    short: "Presented a poster at the AAAR Annual Conference."
     image: "/assets/news/aaar-2025.jpg"
     alt: "Yoonsub Kim next to his poster at the AAAR conference"
 
   - date: "June 2025"
     text: "Attended the North Carolina PFAS Testing Network meeting."
+    short: "Attended the NC PFAS Testing Network meeting."
     image: "/assets/news/ncpfast-2025.jpg"
     alt: "Yoonsub Kim next to the NC PFAS Testing Network banner"
