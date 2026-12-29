@@ -11,6 +11,7 @@ Layout based on Martin Saveski's academic template.
 | Publications (newest first) | `_data/publications.yaml` |
 | Education / work timeline | `_data/experience.yaml` |
 | Bio text | `index.html` |
+| News page (newest first; photos go in `assets/news/`) | `_data/news.yaml` |
 | Styles | `libs/custom/my_css.css` |
 
 **New CV:** upload the PDF to `assets/cv/`, then change `cv:` in `_data/main_info.yaml`.

@@ -1,0 +1,17 @@
+---
+layout: default
+title: News
+permalink: /news/
+---
+<div class="docs-section" id="news">
+  <h4>News</h4>
+  {% for item in site.data.news.items %}
+  <div class="news-item">
+    <div class="news-date">{{ item.date }}</div>
+    <div class="news-body">
+      <p>{{ item.text }}</p>
+      {% if item.image %}<a href="{{ item.image | prepend: site.baseurl }}"><img src="{{ item.image | prepend: site.baseurl }}" alt="{{ item.alt }}" loading="lazy"></a>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</div>
